@@ -1,6 +1,6 @@
 # EthernetTester
 
-Handheld field tester for Ethernet wall sockets and cabling. It brings up a link with DHCP or a static address, then pings a target and shows the round-trip time on a touchscreen. Firmware for an Arduino-compatible board, written in C++ with the Arduino toolchain.
+Handheld field tester for Ethernet wall sockets and cabling. It brings up a link with DHCP or a static address, then pings a target and shows the round-trip time on a touchscreen. Firmware for an Arduino Mega 2560, written in C++ with the Arduino toolchain.
 
 The on-screen interface is in Italian.
 
@@ -15,6 +15,7 @@ The on-screen interface is in Italian.
 
 ## Hardware and libraries
 
+- Arduino Mega 2560 (the repo's `.vscode/arduino.json` targets `arduino:avr:mega`)
 - ENC28J60 Ethernet controller over SPI
 - 320×480 TFT touchscreen (the code comments reference an ILI9486 controller)
 - Libraries: [EtherCard](https://github.com/njh/EtherCard), [MCUFRIEND_kbv](https://github.com/prenticedavid/MCUFRIEND_kbv), [Adafruit_GFX](https://github.com/adafruit/Adafruit-GFX-Library), [TouchScreen](https://github.com/adafruit/Adafruit_TouchScreen)
@@ -23,7 +24,7 @@ The on-screen interface is in Italian.
 
 1. Install the four libraries above from the Arduino Library Manager.
 2. Open `InterfacciaV2.1.ino` in the Arduino IDE. `DisplayModule.ino` and `EthernetModule.ino` in the same folder are compiled with it.
-3. Select your board and port, then upload. The touchscreen calibration constants (`TS_LEFT`, `TS_RT`, `TS_TOP`, `TS_BOT`) in `DisplayModule.ino` are specific to the original panel and may need adjusting.
+3. Select the Arduino Mega 2560 and its port, then upload. The touchscreen calibration constants (`TS_LEFT`, `TS_RT`, `TS_TOP`, `TS_BOT`) in `DisplayModule.ino` are specific to the original panel and may need adjusting.
 
 ## Source layout
 
